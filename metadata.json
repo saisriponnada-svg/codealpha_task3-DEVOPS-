@@ -1,0 +1,6 @@
+{
+  "name": "Azure DevOps Playground",
+  "description": "An interactive environment to design, simulate, and monitor Azure CI/CD Pipelines, Azure Container Registry, Azure App Service deployments, and automate Java projects using Gradle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
